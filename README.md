@@ -2,7 +2,9 @@
 
 **Microsoft Excel | PivotTables | PivotCharts | Slicers | Retail Analytics**
 
-An interactive Excel portfolio project designed to help retail and e-commerce stakeholders monitor sales performance, profitability, regional contribution and product trends.
+Which products drive sales, and how much revenue becomes profit? I used Excel PivotTables and slicers to explore 3,500 orders across products and regions.
+
+[Workbook](ecommerce_sales_data.xlsx) · [Source CSV](Ecommerce_sales_original_data.csv)
 
 ## Dashboard preview
 
